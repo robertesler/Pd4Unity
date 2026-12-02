@@ -1,3 +1,5 @@
+//The EffectInstance is only available in 6.7
+#if UNITY_6000_7_OR_NEWER
 using Unity.Burst;
 using Unity.IntegerTime;
 using UnityEngine;
@@ -170,7 +172,7 @@ namespace TestEffect
         }
     }
 }//namespace
-
+#endif
 
 
 
